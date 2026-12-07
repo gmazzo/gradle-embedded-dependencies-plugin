@@ -44,7 +44,7 @@ class EmbeddedDependenciesPluginTest {
         }
 
     fun args() = listOf(
-        arguments(GradleVersion.version("8.2"), null),
+        arguments(GradleVersion.version("8.14"), null),
         arguments(GradleVersion.current(), null),
         arguments(GradleVersion.current(), "--isolated-projects"),
     )
